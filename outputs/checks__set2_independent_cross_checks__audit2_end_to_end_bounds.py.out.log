@@ -1,0 +1,21 @@
+# command: python3 set2_independent_cross_checks/audit2_end_to_end_bounds.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 0.1s  timeout: 30s
+
+
+=== Testing Subsection 5.1: Joining Probability u, Jensen Bound, & Capacity Bound ===
+  Joining probability u exact match:    u=0.52238022, err=2.220e-16
+  Jensen bound P(C cap D0 != 0):        0.62376229 <= 0.77187935
+  Paley-Zygmund capacity lower bound on U verified.
+
+=== Testing Subsection 6.4 Two-Level Non-Simultaneous Stopping-Time Tree Induction ===
+  E[sum_chosen W_Q'] = 1.78174795
+  E[child RHS]       = 1.97499443
+  E[W_Q]             = 3.74318759
+  Top eq:prefix RHS  = 3.74318759
+  Full 2-level non-simultaneous tree induction chain verified!
+
+=== Testing Lemma 5 Dyadic Majorant Sum Near k = 0 (line 515) ===
+  Max (sum * |k|^2) over R, delta_R<=0.5, |k|<=10: 1.8336 (uniformly bounded!)
+
+ALL AUDIT 2 END-TO-END CHECKS PASSED!
+

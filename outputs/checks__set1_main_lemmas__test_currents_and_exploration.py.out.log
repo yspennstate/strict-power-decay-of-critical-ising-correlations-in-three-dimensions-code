@@ -1,0 +1,21 @@
+# command: python3 set1_main_lemmas/test_currents_and_exploration.py  (cwd: checks/set1_main_lemmas)
+# status: PASS  exit: 0  wall: 18.8s  timeout: 30s
+
+=== Test 1-3, 6-7: lem:occ, lem:mixed, lem:projection, Sec 6.3, Sec 6.4 ===
+  [PASS] K4+tail: all exact identities & inequalities verified.
+  [PASS] K5: all exact identities & inequalities verified.
+  [PASS] TriPrism: all exact identities & inequalities verified.
+  [PASS] K4_union_K2: all exact identities & inequalities verified.
+=== Test 4: Section 6.1 eq:prefix (exact parity exploration & disjointness) ===
+  [PASS] K5 (empty): eq:prefix & disjointness verified (vertex-revisit trail seen: False).
+  [PASS] K5_single_B (empty): eq:prefix & disjointness verified (vertex-revisit trail seen: True).
+  [PASS] Cube3D (empty): eq:prefix & disjointness verified (vertex-revisit trail seen: False).
+  [PASS] Cube3D (after_1step_tip=2): eq:prefix & disjointness verified (vertex-revisit trail seen: False).
+  [PASS] Cube3D_with_diag_deg4 (empty): eq:prefix & disjointness verified (vertex-revisit trail seen: True).
+  [PASS] Cube3D_with_diag_deg4 (after_1step_tip=2): eq:prefix & disjointness verified (vertex-revisit trail seen: False).
+  [PASS] TwoK4_bridge (empty): eq:prefix & disjointness verified (vertex-revisit trail seen: True).
+  [PASS] TwoK4_bridge (after_1step_tip=2): eq:prefix & disjointness verified (vertex-revisit trail seen: False).
+=== Test 5: Section 6.2 lem:interior folded-current bound ===
+  [PASS] 3x2 symmetric box: F_L-F_D0 = 0.021592 <= mass(z->P) = 0.411802 <= F_L(theta z, u) = 0.555773; exact internal-connection identity verified.
+ALL FINITE-GRAPH CURRENT & EXPLORATION TESTS PASSED EXACTLY!
+

@@ -1,0 +1,12 @@
+# command: python3 set2_independent_cross_checks/verify_diagonal_hankel_and_full_folding.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 0.2s  timeout: 30s
+
+=== 1. Testing exact 3D 2x2x4 torus Ising (RP, MMS, IR bound) ===
+  [PASS] 3D 2x2x4 torus Ising: IR bound & reflection symmetries verified!
+=== 2. Testing Lemma lem:slice diagonal parity cancellation & Hankel PSD ===
+  [PASS] Diagonal-slice shift identity, (-1)^{j+l} parity cancellation, and Hankel PSD verified!
+=== 3. Testing Section 6.2 absent-edge inclusion-exclusion spin identity ===
+  [PASS] Absent-edge spin expectation identity verified on all edge subsets A (|A| <= 3)!
+
+ALL TESTS IN verify_diagonal_hankel_and_full_folding.py PASSED!
+

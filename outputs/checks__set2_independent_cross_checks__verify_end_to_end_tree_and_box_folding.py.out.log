@@ -1,0 +1,12 @@
+# command: python3 set2_independent_cross_checks/verify_end_to_end_tree_and_box_folding.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 0.0s  timeout: 30s
+
+=== 1. Testing full multi-face box inequality F_Lambda(z,u) - F_{D_0}(z,u) <= sum_j F(z, theta_j u) ===
+  [PASS] Infinite 2-leg ladder vs D_0=[-2,2]x{0,1}: strict gap G_inf - F_D0 = 0.000917 <= G(theta_+)+G(theta_-) = 0.128954
+=== 2. Testing Section 8.2 marking & Frostman energy on synthetic mixed branching trees ===
+  [PASS] Tree marking verified on 384 leaves and 384 marked (v, w) pairs!
+=== 3. Testing Section 4 (Lemma lem:newton) record scale selection ===
+  [PASS] Lemma lem:newton record-scale inequalities verified!
+
+ALL TESTS IN verify_end_to_end_tree_and_box_folding.py PASSED!
+

@@ -1,0 +1,14 @@
+# command: python3 set4_lower_bound_cross_checks/verify_paper_core.py  (cwd: checks/set4_lower_bound_cross_checks)
+# status: PASS  exit: 0  wall: 0.1s  timeout: 30s
+
+=== Lemmas 7, 8, 9: Exact two-current enumeration on 5-vertex graph ===
+  Lemma 7 (eq:one & exact eq:two identity): PASS (max err < 1e-11)
+  Lemma 7 (eq:rank): PASS (max err < 1e-12)
+  Lemma 8 (lem:mixed): P_mixed_miss=0.566983 <= sqrt(Q_miss)=0.655563: PASS
+  Lemma 9 (lem:projection): q_H(0, {1,3})=0.266117 >= projection bound for all nu: PASS
+=== Section 6.1: Odd-edge exploration endpoint-change inequality (eq:prefix) ===
+  eq:prefix check: E[1_entry sum F_H'(y',u)/F_H'(y',d)] = 1.866349 <= RHS = 2.219276: PASS
+=== Lemma 11: MST scale-counting bound in fibres ===
+  100 random point clouds: max scales/(N-1) = 4.000 <= MST bound 32.000: PASS
+ALL CORE PAPER CHECKS PASSED!
+

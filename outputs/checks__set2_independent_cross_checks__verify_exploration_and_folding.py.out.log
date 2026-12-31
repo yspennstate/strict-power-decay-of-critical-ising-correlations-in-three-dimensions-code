@@ -1,0 +1,15 @@
+# command: python3 set2_independent_cross_checks/verify_exploration_and_folding.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 0.5s  timeout: 30s
+
+=== Testing Section 6.1 odd-edge exploration and eq:prefix ===
+  [PASS] 2x4 grid (B={2,6}, D={2,6}): LHS=4.917521 <= RHS=4.917521 (revisits seen: 0, y'=u cases: 4)
+  [PASS] 2x4 grid (B={2,6}, D={6}): LHS=2.179749 <= RHS=2.179749 (revisits seen: 0, y'=u cases: 2)
+  [PASS] 2x2x2 cube + chords (high degree revisits): LHS=1.754549 <= RHS=2.083280 (revisits seen: 3, y'=u cases: 29)
+  [PASS] Cube after prefix edge removals: LHS=1.189510 <= RHS=1.578960 (revisits seen: 2, y'=u cases: 8)
+  [PASS] Dense 6-vertex irregular (inhomogeneous beta): LHS=2.671462 <= RHS=2.815147 (revisits seen: 5, y'=u cases: 10)
+=== Testing Section 6.2 folding injection & box inequality ===
+  [PASS] Single-face folding bound: P_mass(z -> plane in E_L)=0.088970 <= F(theta z, u)=0.130714 (F(z,u)=0.377535)
+  [PASS] Exact labelled-edge folding involution verified as bijection on 70 folded multigraphs (incl. paths through u and E_Pi edges!)
+
+ALL TESTS IN verify_exploration_and_folding.py PASSED!
+

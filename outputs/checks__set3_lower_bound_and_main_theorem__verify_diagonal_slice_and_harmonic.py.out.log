@@ -1,0 +1,14 @@
+# command: python3 set3_lower_bound_and_main_theorem/verify_diagonal_slice_and_harmonic.py  (cwd: checks/set3_lower_bound_and_main_theorem)
+# status: PASS  exit: 0  wall: 0.0s  timeout: 30s
+
+=== CHECK 1: Lemma 6 Lebowitz / Aizenman 4-point pairing bounds ===
+  25 random 6-vertex graphs x 4 quartets: min(W-H)=-5.55e-17, max((W-H)-2*min_pi)=4.44e-16
+
+=== CHECK 2: Lemma 3 diagonal-layer Fourier identity & sign cancellation ===
+  Diagonal-layer Fourier parity identity verified on (Z/8Z)^2: max_err = 1.18e-14
+
+=== CHECK 3: DCP (1.17) Cauchy-Schwarz gradient bound via T^j(I-T) ===
+  Transfer-matrix verification: |G(k,x_perp) - G(k+1,x_perp)| <= g(k) - g(k+1) verified for k=0..23.
+
+ALL ADDITIONAL CHECKS PASSED.
+

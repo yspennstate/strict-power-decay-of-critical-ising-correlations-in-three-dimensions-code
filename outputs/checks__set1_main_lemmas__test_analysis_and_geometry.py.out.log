@@ -1,0 +1,21 @@
+# command: python3 set1_main_lemmas/test_analysis_and_geometry.py  (cwd: checks/set1_main_lemmas)
+# status: PASS  exit: 0  wall: 0.2s  timeout: 30s
+
+=== Test 1: Lemma lem:patch unimodular permitted-normal bases ===
+  [PASS] S^2 min projection = 0.5798 (>= 1/sqrt(3)), min |1-e^(ik.d)|/|k| = 0.3001
+=== Test 2: Lemma lem:slice Poisson mixture concavity & ratio ===
+  [PASS] 50 adversarial Poisson mixtures satisfy concavity, (tf)'>=0, and eq:decr with C=1/2.
+=== Test 3: Spectral inequalities in lem:patch and lem:four ===
+  [PASS] sup_{0<=v<=1} v^n(1-v^t) <= 1/(n+1) verified.
+=== Test 4: Section 6.3 flatness -> prediction geometry ===
+  [PASS] Worst-case dist(o_{Q'}, pred_line) / r = 4.084 (< 20).
+=== Test 5: Section 7 lem:bend identities & MST scale counting ===
+  [PASS] Dyadic telescoping exact, 1/3-shift exact, MST scale bound verified (max ratio 0.0045).
+=== Test 6: Section 8 parameters, nesting, separation, and exponents ===
+  [PASS] All Section 8 parameter, nesting, separation, and exponent bounds verified (exp_sum=-0.4928 < -0.4).
+ALL ANALYTIC & GEOMETRIC CHECKS PASSED!
+
+[stderr]
+<repo>/checks/set1_main_lemmas/test_analysis_and_geometry.py:8: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+  lower bound max_a |1 - exp(i k . d_a)| / |k| > 0 on [-pi, pi]^3 \ {0}.
+

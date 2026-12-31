@@ -1,0 +1,42 @@
+# command: python3 set2_independent_cross_checks/verify_currents_and_switching.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 22.1s  timeout: 30s
+
+=== Testing graph: Irregular 5-vertex with triangles (V=5, E=7) ===
+  [PASS] Wick upper bound & 4-point Lebowitz bound on all 4-tuples
+  [PASS] Lemma lem:occ eq:rank exact identity on all vertices i
+  [PASS] Lemma lem:occ eq:one and eq:two (exact variance identity) for all (u,v,z,k) incl. repeats
+  [PASS] Lemma lem:mixed for all subsets D0 and pairs (u,v) incl. u=v
+  [PASS] Lemma lem:projection (M PSD, diag=q_H, S-cols=F_H, eq:projection)
+  [PASS] Section 6.3 Q_{yx}-mixture Cauchy-Schwarz inequality
+  [PASS] Section 6.4 conditional bound P(z in C | S) >= q_H(z, S)/2
+=== Testing graph: 2x3 grid at beta=0.22165 (V=6, E=7) ===
+  [PASS] Wick upper bound & 4-point Lebowitz bound on all 4-tuples
+  [PASS] Lemma lem:occ eq:rank exact identity on all vertices i
+  [PASS] Lemma lem:occ eq:one and eq:two (exact variance identity) for all (u,v,z,k) incl. repeats
+  [PASS] Lemma lem:mixed for all subsets D0 and pairs (u,v) incl. u=v
+  [PASS] Lemma lem:projection (M PSD, diag=q_H, S-cols=F_H, eq:projection)
+  [PASS] Section 6.3 Q_{yx}-mixture Cauchy-Schwarz inequality
+  [PASS] Section 6.4 conditional bound P(z in C | S) >= q_H(z, S)/2
+=== Testing graph: Disconnected 5-vertex graph (V=5, E=4) ===
+  [PASS] Wick upper bound & 4-point Lebowitz bound on all 4-tuples
+  [PASS] Lemma lem:occ eq:rank exact identity on all vertices i
+  [PASS] Lemma lem:occ eq:one and eq:two (exact variance identity) for all (u,v,z,k) incl. repeats
+  [PASS] Lemma lem:mixed for all subsets D0 and pairs (u,v) incl. u=v
+  [PASS] Lemma lem:projection (M PSD, diag=q_H, S-cols=F_H, eq:projection)
+  [PASS] Section 6.3 Q_{yx}-mixture Cauchy-Schwarz inequality
+  [PASS] Section 6.4 conditional bound P(z in C | S) >= q_H(z, S)/2
+=== Testing graph: K4 at beta=0.7 (V=4, E=6) ===
+  [PASS] Wick upper bound & 4-point Lebowitz bound on all 4-tuples
+  [PASS] Lemma lem:occ eq:rank exact identity on all vertices i
+  [PASS] Lemma lem:occ eq:one and eq:two (exact variance identity) for all (u,v,z,k) incl. repeats
+  [PASS] Lemma lem:mixed for all subsets D0 and pairs (u,v) incl. u=v
+  [PASS] Lemma lem:projection (M PSD, diag=q_H, S-cols=F_H, eq:projection)
+  [PASS] Section 6.3 Q_{yx}-mixture Cauchy-Schwarz inequality
+  [PASS] Section 6.4 conditional bound P(z in C | S) >= q_H(z, S)/2
+
+ALL TESTS IN verify_currents_and_switching.py PASSED!
+
+[stderr]
+<repo>/checks/set2_independent_cross_checks/verify_currents_and_switching.py:73: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+  """Spin matrix on H \ removed_verts, extended by 0 on removed rows/cols."""
+

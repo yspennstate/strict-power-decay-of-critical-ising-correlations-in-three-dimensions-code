@@ -1,0 +1,15 @@
+# command: python3 set3_lower_bound_and_main_theorem/verify_spectral_and_newton.py  (cwd: checks/set3_lower_bound_and_main_theorem)
+# status: PASS  exit: 0  wall: 0.0s  timeout: 30s
+
+=== CHECK 1: Lemma 2 unimodular permitted-normal bases ===
+  500 sphere directions: all unimodular permitted bases, min z.d = 0.583166 >= 1/sqrt(3) = 0.577350
+
+=== CHECK 2: Lemma 3 Poisson kernel properties for u in (-1, 1) ===
+  1/f concavity in t, t*f monotonicity, and eq:decr (C=1/2) verified for signed-u mixtures.
+
+=== CHECK 3: Section 6 & 8 constant and exponent inequalities ===
+  Section 6: for C=100.0, L=2^47 gives exponent 0.3955 < 0.4000
+  Section 8.2: log(K_min)=506.1, log10(b_min)=30.0, delta=0.01448 < 0.05, final b-exponent=-0.49276 < -0.4000
+
+ALL SPECTRAL AND EXPONENT CHECKS PASSED.
+

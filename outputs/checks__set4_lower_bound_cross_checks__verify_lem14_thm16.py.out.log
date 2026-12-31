@@ -1,0 +1,25 @@
+# command: python3 set4_lower_bound_cross_checks/verify_lem14_thm16.py  (cwd: checks/set4_lower_bound_cross_checks)
+# status: PASS  exit: 0  wall: 130.7s  timeout: 900s
+
+=== Lemma 14: Fejer ratio, trig ratio, Poisson kernel, and 3D RP GFF check ===
+  Fejer ratio max A*D_2R/D_AR = 2.175053 <= theory 2.175343
+  Trig ratio min A^2*(1-cos(1/AR))/(1-cos(1/R)) = 1.000000 >= 1.0
+  Poisson kernel P_u(t) nonincreasing & t*P_u(t) nondecreasing: PASS
+  3D RP GFF (mass=0.25): Fejer err=4.00e-15, min F/chi_R=0.2781, Claim B max ratio=0.5878
+  3D RP GFF (mass=0.08): Fejer err=2.90e-13, min F/chi_R=0.2237, Claim B max ratio=0.5992
+=== Theorem 16: Explicit cutoff theta_s, discrete product rule, ||(1-s^2 Delta)(theta_s psi)||_2^2, Plancherel ===
+  R=4, s=1: |supp(theta_s)|= 8666, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 335.2980
+  R=4, s=2: |supp(theta_s)|=23382, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 538.4105
+  R=4, s=4: |supp(theta_s)|=43694, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 1142.1563
+  R=6, s=1: |supp(theta_s)|=20186, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 294.5542
+  R=6, s=2: |supp(theta_s)|=56502, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 488.8166
+  R=6, s=6: |supp(theta_s)|=154726, ||(1-s^2 Delta)(theta_s psi)||_2^2 / (R^2 s g(R)^2) = 1471.8825
+  Exact 3D Plancherel + Fourier CS check: norm2_err=1.14e-12, <b,u>^2=2.4532e+01 <= RHS=1.0013e+04: PASS
+=== Theorem 16: Dyadic shell Claim A & DCP denominator matching ===
+  Profile p=1.0    : (sum d_s/s)/S_R=8.2064 (>=0.5), S_80R/S_R=67.30 (<=13121), chi_80R/(R*S_80R)=955.14 (<=1921)
+  Profile p=1.036  : (sum d_s/s)/S_R=7.9673 (>=0.5), S_80R/S_R=57.53 (<=13121), chi_80R/(R*S_80R)=937.22 (<=1921)
+  Profile p=1.5    : (sum d_s/s)/S_R=5.2881 (>=0.5), S_80R/S_R=8.19 (<=13121), chi_80R/(R*S_80R)=630.81 (<=1921)
+  Profile p=2.0    : (sum d_s/s)/S_R=3.2194 (>=0.5), S_80R/S_R=1.80 (<=13121), chi_80R/(R*S_80R)=194.12 (<=1921)
+  Profile step-drop: (sum d_s/s)/S_R=4.2267 (>=0.5), S_80R/S_R=101.36 (<=13121), chi_80R/(R*S_80R)=1265.44 (<=1921)
+ALL LEMMA 14 + THEOREM 16 CHECKS PASSED!
+

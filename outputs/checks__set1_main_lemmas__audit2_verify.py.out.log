@@ -1,0 +1,42 @@
+# command: python3 set1_main_lemmas/audit2_verify.py  (cwd: checks/set1_main_lemmas)
+# status: PASS  exit: 0  wall: 9.7s  timeout: 30s
+
+
+=== TEST 1: Section 2 (Wick, MMS, Transfer operator, eq:axis) ===
+  [PASS] Wick (with repeats), 2D/3D coord/bond/diagonal MMS, and 3D site-plane RP verified exactly.
+
+=== TEST 2: Section 3 (lem:patch unimodular bases & lem:slice diagonal parity) ===
+  [PASS] All 24 unimodular bases have det=+-1; min |1-e^(ik.d)|/|k| = 0.3001
+  [PASS] Diagonal parity shift, diagonal Hankel PSD, 1/f concavity, tf monotonicity, eq:decr verified.
+
+=== TEST 3: Section 4 (lem:four complex power & 3-gap diagonal separation) ===
+  [PASS] Complex-power bound and 3-gap diagonal separation verified on 2000 non-exceptional points.
+
+=== TEST 4: Section 5 (lem:occ, lem:mixed, lem:projection — EXACT 3-state currents) ===
+  [PASS] eq:one, eq:two, eq:rank, lem:mixed (u!=v & u==v), lem:projection verified to 1e-12.
+
+=== TEST 5: Section 6.1 (eq:prefix — EXACT parity exploration with vertex revisits!) ===
+  [PASS] 101 prefixes & 463 eq:prefix instances checked EXACTLY
+         (max vertex revisits = 3; ZERO disjointness or inequality violations).
+
+=== TEST 6: Section 6.2 (lem:interior — folded-current injection & incl-excl) ===
+  [PASS] Folded-current injection verified on 324 labelled configs (with plane edge E_pi): lhs=0.304376 <= rhs=0.444425
+  [PASS] Inclusion-exclusion (err=3.55e-17) & F_Lam - F_D0 (0.00819) <= F_Lam(theta z, u) (0.22325) verified.
+
+=== TEST 7: Section 6.3 & 6.4 (Prediction geom, CS mixture, terminal q_H/2, re-entry) ===
+  [PASS] Prediction geometry: max dist(o_Q', l_pred)/r = 3.670 (threshold 20.0).
+  [PASS] 6.3 CS mixture inequality & 6.4 P(z in C | S) >= q_H(z, S)/2 verified to 1e-11.
+
+=== TEST 8: Section 7 (lem:bend — 1/3-grid, chord telescoping, extrapolation, MST) ===
+  [PASS] 1/3-grid, chord telescoping, linear extrapolation, and MST bound verified (max witnessed/(N-1) = 6.00 <= 80.00).
+
+=== TEST 9: Section 8 (Parameter non-circularity, geometry, exponents, d=4 check) ===
+  [PASS] Explicit non-circular params: L=2^47, M=3, delta=0.01023, b^n exp=-0.49659 < -0.4.
+  [PASS] All Section 8.1 & 8.2 geometric/separation/flatness inequalities verified.
+  [PASS] d=4 failure check: Coulomb exponent d-2=2 > curve dimension 1 => Frostman needs b^{(2+delta)n}
+         => line 1242 gets extra b^n factor => h < n/64 would require K > b^{64}, breaking M->infty in lem:bend.
+
+======================================================================
+ALL 9 ADVERSARIAL COMPUTATIONAL VERIFICATION SUITES PASSED!
+======================================================================
+

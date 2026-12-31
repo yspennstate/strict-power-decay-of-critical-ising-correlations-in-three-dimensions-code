@@ -1,0 +1,28 @@
+# command: python3 set2_independent_cross_checks/audit2_exploration_and_capacity.py  (cwd: checks/set2_independent_cross_checks)
+# status: PASS  exit: 0  wall: 0.1s  timeout: 30s
+
+
+=== Testing Odd-Edge Exploration & eq:prefix on 6-vert dense graph (with revisits) ===
+  Configs with vertex revisits before B: 4/32
+  Conditional parity law max error:      2.776e-16
+  eq:prefix max (LHS - RHS) over B:      6.661e-16 (must be <= 0)
+  Disjointness of Omega(l, u) verified:  YES (100% exact)
+  Nested prefix->child max (LHS - RHS):  -2.185e-01 (must be <= 0)
+
+=== Testing Odd-Edge Exploration & eq:prefix on 2x2x2 cube ===
+  Configs with vertex revisits before B: 0/32
+  Conditional parity law max error:      6.106e-16
+  eq:prefix max (LHS - RHS) over B:      -5.112e-02 (must be <= 0)
+  Disjointness of Omega(l, u) verified:  YES (100% exact)
+  Nested prefix->child max (LHS - RHS):  -7.822e-02 (must be <= 0)
+
+=== Testing Mixture Cauchy-Schwarz Inequality (line 961) ===
+  Max ratio LHS/RHS over 40 random graphs: 0.568010 (must be <= 1)
+
+=== Testing Subsection 6.4 Conditional Lower Bound P(z in C | S) >= q_H(z,S)/2 ===
+  Number of distinct components S checked: 16
+  Min slack vs 1 - sqrt(1 - q_H(z, S)):    -0.000000 (must be >= 0)
+  Min slack vs q_H(z, S) / 2:              0.010740 (must be >= 0)
+
+ALL AUDIT 2 EXPLORATION & CAPACITY CHECKS PASSED!
+
